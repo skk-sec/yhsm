@@ -7,7 +7,7 @@ This small public package bootstraps repository access for an explicitly authori
 Download and verify the currently qualified Stage-0 bootstrap in one copy-and-paste step:
 
 ```sh
-curl -fsSLo bootstrap.sh https://raw.githubusercontent.com/skk-sec/yhsm/cfeb131261547123928dd2a86ac61043d0758050/bootstrap.sh && echo '92bad9de8f3385bb5cc1d1503c98972f9ea6322ae812788c5cf4c757e00d5f94  bootstrap.sh' | sha256sum -c -
+curl -fsSLo bootstrap.sh https://raw.githubusercontent.com/skk-sec/yhsm/ee2ea009065fcb90699d2e538fb9f95b5d62c75f/bootstrap.sh && echo '92bad9de8f3385bb5cc1d1503c98972f9ea6322ae812788c5cf4c757e00d5f94  bootstrap.sh' | sha256sum -c -
 ```
 
 The expected result is:
